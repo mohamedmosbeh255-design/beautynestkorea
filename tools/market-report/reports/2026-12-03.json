@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:52:12.496Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Retinol / Retinoids",
+      "views": 696,
+      "previous": 586,
+      "delta": 110
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "views": 384,
+      "previous": 284,
+      "delta": 100
+    },
+    {
+      "name": "Vitamin C",
+      "views": 723,
+      "previous": 628,
+      "delta": 95
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 330,
+      "previous": 292,
+      "delta": 38
+    },
+    {
+      "name": "Niacinamide",
+      "views": 19,
+      "previous": 8,
+      "delta": 11
+    },
+    {
+      "name": "Squalane",
+      "views": 88,
+      "previous": 84,
+      "delta": 4
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 172,
+      "previous": 170,
+      "delta": 2
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 50,
+      "previous": 49,
+      "delta": 1
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 46,
+      "previous": 46,
+      "delta": 0
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 32,
+      "previous": 35,
+      "delta": -3
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 72,
+      "previous": 76,
+      "delta": -4
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 259,
+      "previous": 267,
+      "delta": -8
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 665,
+      "previous": 682,
+      "delta": -17
+    },
+    {
+      "name": "Ceramides",
+      "views": 123,
+      "previous": 151,
+      "delta": -28
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 174,
+      "previous": 204,
+      "delta": -30
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 385,
+      "previous": 557,
+      "delta": -172
+    }
+  ],
+  "trendTerms": [],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "Neutrogena Study Reveals Eight-Week Anti-Ageing Skincare",
+    "성분 따지는 소비자 잡아라…NAD+·PDRN 스킨케어 약국 입점 잇따라",
+    "I asked a dermatologist about Primark’s budget PDRN range",
+    "Skincare lovers are obsessed with retinol serum that gives you a 'new skin effect'",
+    "Heart Evangelista brings the PDRN craze to local skincare with Luxelle",
+    "I Found the Best Skin Care Deals on Amazon Today—Grab a Kylie Jenner-Used Retinol and More Favorites From $12",
+    "The Medicube K-beauty deals I’m stocking up on for Black Friday",
+    "PSA: The Viral Medicube PDRN Serum Is 30% Off for Black Friday",
+    "The 14 Best Retinol Serums And Creams, Recommended By Dermatologists",
+    "16 best retinol creams and serums for smoother, younger-looking skin",
+    "PDRN Is Having a Major Skincare Moment—9 Serums an Esthetician Recommends",
+    "A Review of Medicube’s 3 Best K-Beauty Skin Care Products"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 19
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 18
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 11
+    },
+    {
+      "name": "Peptides",
+      "count": 3
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "count": 2
+    },
+    {
+      "name": "Exosomes",
+      "count": 2
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-02 vs 2026-12-01"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 0 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "138 headline(s) read · 54 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-02 vs 2026-12-01). Biggest rise: **Retinol / Retinoids** +110 views (+18.8%). Highest volume: **Retinol / Retinoids** (696 views). Secondary Google Trends signal: none today (12/12 markets answered, 120 items scanned, 0 skincare matches).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 138 headline(s) read across 2 quer(ies), 54 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (19 headline(s)), brand **COSRX** (3 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-02 vs 2026-12-01):** up — Retinol / Retinoids +110 views; down — Tranexamic Acid -172 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
