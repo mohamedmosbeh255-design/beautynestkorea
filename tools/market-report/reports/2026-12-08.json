@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T17:25:05.214Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Retinol / Retinoids",
+      "views": 683,
+      "previous": 569,
+      "delta": 114
+    },
+    {
+      "name": "Vitamin C",
+      "views": 614,
+      "previous": 562,
+      "delta": 52
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 288,
+      "previous": 236,
+      "delta": 52
+    },
+    {
+      "name": "Ceramides",
+      "views": 139,
+      "previous": 100,
+      "delta": 39
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "views": 316,
+      "previous": 279,
+      "delta": 37
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 634,
+      "previous": 599,
+      "delta": 35
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 328,
+      "previous": 298,
+      "delta": 30
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 79,
+      "previous": 61,
+      "delta": 18
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 196,
+      "previous": 179,
+      "delta": 17
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 42,
+      "previous": 33,
+      "delta": 9
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 47,
+      "previous": 39,
+      "delta": 8
+    },
+    {
+      "name": "Niacinamide",
+      "views": 21,
+      "previous": 13,
+      "delta": 8
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 45,
+      "previous": 46,
+      "delta": -1
+    },
+    {
+      "name": "Squalane",
+      "views": 67,
+      "previous": 69,
+      "delta": -2
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 139,
+      "previous": 144,
+      "delta": -5
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 260,
+      "previous": 312,
+      "delta": -52
+    }
+  ],
+  "trendTerms": [
+    "berck"
+  ],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "Uniproma compares bakuchiol with retinol in four laboratory tests",
+    "Why Your Body Needs PDRN Too: Vaseline Leaps Ahead on Bodycare Innovation",
+    "Can You Use Retinol, Vitamin C And Exfoliating Acids Together? What Dermatologists Say",
+    "성분 따지는 소비자 잡아라…NAD+·PDRN 스킨케어 약국 입점 잇따라",
+    "I asked a dermatologist about Primark’s budget PDRN range",
+    "Collagen + PDRN: Why Experts Are Pairing These Ingredients for Firmer, Plumper Skin",
+    "What Is PDRN? Skin Benefits, Risks and Products to Try",
+    "Leighton Meester Swears By This Snail Mucin for Glowing Skin and It's 50% Off for Black Friday",
+    "We tested more than a dozen viral Medicube products — these are the ones actually worth it",
+    "PDRN is trending. Some dermatologists call it a legit anti-aging ingredient",
+    "The beauty directors’ guide to K-beauty, from PDRN to snail mucin",
+    "The Body Retinol That Proves Skincare Shouldn’t Stop at the Neck"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 42
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 12
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 5
+    },
+    {
+      "name": "Exosomes",
+      "count": 3
+    },
+    {
+      "name": "Bakuchiol",
+      "count": 1
+    },
+    {
+      "name": "Collagen",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    },
+    {
+      "name": "Peptides",
+      "count": 1
+    },
+    {
+      "name": "Sunscreen (unspecified)",
+      "count": 1
+    },
+    {
+      "name": "Vitamin C",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-07 vs 2026-12-06"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 1 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 63 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-07 vs 2026-12-06). Biggest rise: **Retinol / Retinoids** +114 views (+20.0%). Highest volume: **Retinol / Retinoids** (683 views). Secondary Google Trends signal: \"berck\" in 1 market(s).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 63 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (42 headline(s)), brand **Anua** (3 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-07 vs 2026-12-06):** up — Retinol / Retinoids +114 views; down — Azelaic Acid -52 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
