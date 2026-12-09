@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T19:38:02.568Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Tranexamic Acid",
+      "views": 482,
+      "previous": 328,
+      "delta": 154
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 375,
+      "previous": 260,
+      "delta": 115
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "views": 754,
+      "previous": 683,
+      "delta": 71
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 687,
+      "previous": 634,
+      "delta": 53
+    },
+    {
+      "name": "Vitamin C",
+      "views": 652,
+      "previous": 614,
+      "delta": 38
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 76,
+      "previous": 45,
+      "delta": 31
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "views": 344,
+      "previous": 316,
+      "delta": 28
+    },
+    {
+      "name": "Squalane",
+      "views": 95,
+      "previous": 67,
+      "delta": 28
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 217,
+      "previous": 196,
+      "delta": 21
+    },
+    {
+      "name": "Niacinamide",
+      "views": 37,
+      "previous": 21,
+      "delta": 16
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 94,
+      "previous": 79,
+      "delta": 15
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 55,
+      "previous": 42,
+      "delta": 13
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 147,
+      "previous": 139,
+      "delta": 8
+    },
+    {
+      "name": "Ceramides",
+      "views": 123,
+      "previous": 139,
+      "delta": -16
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 29,
+      "previous": 47,
+      "delta": -18
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 230,
+      "previous": 288,
+      "delta": -58
+    }
+  ],
+  "trendTerms": [],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "Red Ginseng Explained: Why Dermatologists Praise This Anti-Inflammatory K-Beauty Ingredient",
+    "Retinol fears on social media based on myths, says The Ordinary as beginner formula arrives in Malaysia",
+    "Uniproma compares bakuchiol with retinol in four laboratory tests",
+    "I asked a dermatologist about Primark’s budget PDRN range",
+    "Why Your Body Needs PDRN Too: Vaseline Leaps Ahead on Bodycare Innovation",
+    "성분 따지는 소비자 잡아라…NAD+·PDRN 스킨케어 약국 입점 잇따라",
+    "Collagen + PDRN: Why Experts Are Pairing These Ingredients for Firmer, Plumper Skin",
+    "What Is PDRN? Skin Benefits, Risks and Products to Try",
+    "Leighton Meester Swears By This Snail Mucin for Glowing Skin and It's 50% Off for Black Friday",
+    "PDRN is trending. Some dermatologists call it a legit anti-aging ingredient",
+    "The beauty directors’ guide to K-beauty, from PDRN to snail mucin",
+    "The Body Retinol That Proves Skincare Shouldn’t Stop at the Neck"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 40
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 12
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 5
+    },
+    {
+      "name": "Exosomes",
+      "count": 2
+    },
+    {
+      "name": "Bakuchiol",
+      "count": 1
+    },
+    {
+      "name": "Collagen",
+      "count": 1
+    },
+    {
+      "name": "Ginseng",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    },
+    {
+      "name": "Peptides",
+      "count": 1
+    },
+    {
+      "name": "Sunscreen (unspecified)",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-08 vs 2026-12-07"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 0 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 60 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-08 vs 2026-12-07). Biggest rise: **Tranexamic Acid** +154 views (+47.0%). Highest volume: **Tranexamic Acid** (482 views). Secondary Google Trends signal: none today (12/12 markets answered, 120 items scanned, 0 skincare matches).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 60 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (40 headline(s)), brand **Anua** (2 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-08 vs 2026-12-07):** up — Tranexamic Acid +154 views; down — Centella Asiatica (Cica) -58 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
