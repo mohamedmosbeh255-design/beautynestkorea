@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:53:58.905Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Vitamin C",
+      "views": 747,
+      "previous": 507,
+      "delta": 240
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 519,
+      "previous": 444,
+      "delta": 75
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 620,
+      "previous": 558,
+      "delta": 62
+    },
+    {
+      "name": "Ceramides",
+      "views": 153,
+      "previous": 100,
+      "delta": 53
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 52,
+      "previous": 33,
+      "delta": 19
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 84,
+      "previous": 66,
+      "delta": 18
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 169,
+      "previous": 154,
+      "delta": 15
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 282,
+      "previous": 269,
+      "delta": 13
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "views": 798,
+      "previous": 787,
+      "delta": 11
+    },
+    {
+      "name": "Squalane",
+      "views": 72,
+      "previous": 61,
+      "delta": 11
+    },
+    {
+      "name": "Niacinamide",
+      "views": 18,
+      "previous": 13,
+      "delta": 5
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "views": 270,
+      "previous": 267,
+      "delta": 3
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 78,
+      "previous": 78,
+      "delta": 0
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 55,
+      "previous": 61,
+      "delta": -6
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 369,
+      "previous": 388,
+      "delta": -19
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 223,
+      "previous": 255,
+      "delta": -32
+    }
+  ],
+  "trendTerms": [
+    "sridevi"
+  ],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "Korean PDRN Skincare Products Behind the Global K-Beauty Craze in 2026",
+    "A Dermatologist Spilled All the Retinol Products You Should Be Using—From Your 30s to 70s",
+    "Peptides in Skin Care: What They Do and the Best Products to Try",
+    "I asked a dermatologist about Primark’s budget PDRN range",
+    "A 75-Year-Old Shopper Said This $18 Retinol Body Lotion Makes ‘Crepey Upper Arm Skin’ Look ‘100% Better’",
+    "성분 따지는 소비자 잡아라…NAD+·PDRN 스킨케어 약국 입점 잇따라",
+    "COSRX's Best Amazon Black Friday Deals: Cult-Favorite Snail Mucin, Peptide Skincare, and Holiday Gift Sets Up to 50% Off",
+    "Collagen + PDRN: Why Experts Are Pairing These Ingredients for Firmer, Plumper Skin",
+    "What Is PDRN? Skin Benefits, Risks and Products to Try",
+    "Leighton Meester Swears By This Snail Mucin for Glowing Skin and It's 50% Off for Black Friday",
+    "Shoppers Say This Hydrating Retinol Serum Made Their “Fine Lines Disappear” in Days, and It’s Only $10 a Bottle",
+    "The best retinol serums and creams, and exactly how to use them"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 39
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 15
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 6
+    },
+    {
+      "name": "Exosomes",
+      "count": 3
+    },
+    {
+      "name": "Peptides",
+      "count": 3
+    },
+    {
+      "name": "Collagen",
+      "count": 1
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    },
+    {
+      "name": "Sunscreen (unspecified)",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-14 vs 2026-12-13"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 1 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 63 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-14 vs 2026-12-13). Biggest rise: **Vitamin C** +240 views (+47.3%). Highest volume: **Vitamin C** (747 views). Secondary Google Trends signal: \"sridevi\" in 1 market(s).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 63 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (39 headline(s)), brand **Anua** (2 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-14 vs 2026-12-13):** up — Vitamin C +240 views; down — Centella Asiatica (Cica) -32 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
