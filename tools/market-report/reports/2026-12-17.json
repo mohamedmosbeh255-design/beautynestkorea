@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T12:02:41.602Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Retinol / Retinoids",
+      "views": 869,
+      "previous": 760,
+      "delta": 109
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 377,
+      "previous": 334,
+      "delta": 43
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 248,
+      "previous": 223,
+      "delta": 25
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 571,
+      "previous": 555,
+      "delta": 16
+    },
+    {
+      "name": "Squalane",
+      "views": 66,
+      "previous": 57,
+      "delta": 9
+    },
+    {
+      "name": "Ceramides",
+      "views": 107,
+      "previous": 100,
+      "delta": 7
+    },
+    {
+      "name": "Niacinamide",
+      "views": 20,
+      "previous": 18,
+      "delta": 2
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 34,
+      "previous": 34,
+      "delta": 0
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 148,
+      "previous": 156,
+      "delta": -8
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 52,
+      "previous": 64,
+      "delta": -12
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 600,
+      "previous": 615,
+      "delta": -15
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 70,
+      "previous": 85,
+      "delta": -15
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 67,
+      "previous": 83,
+      "delta": -16
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "views": 288,
+      "previous": 324,
+      "delta": -36
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 270,
+      "previous": 321,
+      "delta": -51
+    },
+    {
+      "name": "Vitamin C",
+      "views": 702,
+      "previous": 793,
+      "delta": -91
+    }
+  ],
+  "trendTerms": [],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "Salmon DNA and microneedles: Are they worth the hype and the price?",
+    "Medicube’s PDRN Glow Ritual Gift Set is under $40 — and arrives before Christmas",
+    "Retinol Isn’t the Only Anti-Aging MVP, Derms Say—This Serum Handles “a Different Part of the Aging Picture”",
+    "Retinol Is Still King, but Don’t Sleep on These 5 Under-the-Radar Ingredients, a Pharmacist Says",
+    "My Grandma, 68, Wants to Firm Up Her Turkey Neck—I Told Her About the Retinol Serum Fans Say Leaves Skin “Tight”",
+    "A Dermatologist Spilled All the Retinol Products You Should Be Using—From Your 30s to 70s",
+    "Peptides in Skin Care: What They Do and the Best Products to Try",
+    "Uniproma compares bakuchiol with retinol in four laboratory tests",
+    "I asked a dermatologist about Primark’s budget PDRN range",
+    "A 75-Year-Old Shopper Said This $18 Retinol Body Lotion Makes ‘Crepey Upper Arm Skin’ Look ‘100% Better’",
+    "성분 따지는 소비자 잡아라…NAD+·PDRN 스킨케어 약국 입점 잇따라",
+    "Collagen + PDRN: Why Experts Are Pairing These Ingredients for Firmer, Plumper Skin"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 28
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 15
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 6
+    },
+    {
+      "name": "Bakuchiol",
+      "count": 2
+    },
+    {
+      "name": "Collagen",
+      "count": 2
+    },
+    {
+      "name": "Exosomes",
+      "count": 2
+    },
+    {
+      "name": "Peptides",
+      "count": 2
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-16 vs 2026-12-15"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 0 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 54 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-16 vs 2026-12-15). Biggest rise: **Retinol / Retinoids** +109 views (+14.3%). Highest volume: **Retinol / Retinoids** (869 views). Secondary Google Trends signal: none today (12/12 markets answered, 120 items scanned, 0 skincare matches).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 54 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (28 headline(s)), brand **Medicube** (2 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-16 vs 2026-12-15):** up — Retinol / Retinoids +109 views; down — Vitamin C -91 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
