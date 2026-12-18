@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T11:45:05.456Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Hyaluronic Acid",
+      "views": 322,
+      "previous": 288,
+      "delta": 34
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 86,
+      "previous": 70,
+      "delta": 16
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 163,
+      "previous": 148,
+      "delta": 15
+    },
+    {
+      "name": "Ceramides",
+      "views": 120,
+      "previous": 107,
+      "delta": 13
+    },
+    {
+      "name": "Vitamin C",
+      "views": 712,
+      "previous": 702,
+      "delta": 10
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 61,
+      "previous": 52,
+      "delta": 9
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 74,
+      "previous": 67,
+      "delta": 7
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 378,
+      "previous": 377,
+      "delta": 1
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 32,
+      "previous": 34,
+      "delta": -2
+    },
+    {
+      "name": "Niacinamide",
+      "views": 13,
+      "previous": 20,
+      "delta": -7
+    },
+    {
+      "name": "Squalane",
+      "views": 55,
+      "previous": 66,
+      "delta": -11
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 532,
+      "previous": 571,
+      "delta": -39
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 208,
+      "previous": 248,
+      "delta": -40
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "views": 824,
+      "previous": 869,
+      "delta": -45
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 548,
+      "previous": 600,
+      "delta": -52
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 209,
+      "previous": 270,
+      "delta": -61
+    }
+  ],
+  "trendTerms": [],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "2027's top skincare trend marries tan with vitamin C",
+    "Niacinamide vs vitamin C: Which ingredient should you choose for your skin? | Fashion Trends",
+    "Medicube’s PDRN Glow Ritual Gift Set is under $40 — and arrives before Christmas",
+    "The benefits of PDRN for your hair, according to experts",
+    "A Dermatologist Spilled All the Retinol Products You Should Be Using—From Your 30s to 70s",
+    "We tested more than a dozen viral Medicube products — these are the ones actually worth it",
+    "I asked a dermatologist about Primark’s budget PDRN range",
+    "A 75-Year-Old Shopper Said This $18 Retinol Body Lotion Makes ‘Crepey Upper Arm Skin’ Look ‘100% Better’",
+    "성분 따지는 소비자 잡아라…NAD+·PDRN 스킨케어 약국 입점 잇따라",
+    "Collagen + PDRN: Why Experts Are Pairing These Ingredients for Firmer, Plumper Skin",
+    "What Is PDRN? Skin Benefits, Risks and Products to Try",
+    "Leighton Meester Swears By This Snail Mucin for Glowing Skin and It's 50% Off for Black Friday"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 40
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 16
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 5
+    },
+    {
+      "name": "Vitamin C",
+      "count": 2
+    },
+    {
+      "name": "Bakuchiol",
+      "count": 1
+    },
+    {
+      "name": "Collagen",
+      "count": 1
+    },
+    {
+      "name": "Exosomes",
+      "count": 1
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    },
+    {
+      "name": "Niacinamide",
+      "count": 1
+    },
+    {
+      "name": "Peptides",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-17 vs 2026-12-16"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 0 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 66 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-17 vs 2026-12-16). Biggest rise: **Hyaluronic Acid** +34 views (+11.8%). Highest volume: **Hyaluronic Acid** (322 views). Secondary Google Trends signal: none today (12/12 markets answered, 120 items scanned, 0 skincare matches).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 66 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (40 headline(s)), brand **Medicube** (4 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-17 vs 2026-12-16):** up — Hyaluronic Acid +34 views; down — Benzoyl Peroxide -61 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
