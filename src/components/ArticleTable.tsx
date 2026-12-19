@@ -42,7 +42,10 @@ export function ArticleTableHead({ children }: { children?: ReactNode }) {
 
 export function ArticleTableHeader({ children }: { children?: ReactNode }) {
   return (
-    <th className="border-b border-sage-100 px-4 py-3 text-left text-xs font-bold uppercase tracking-wider text-sage-700">
+    <th
+      scope="col"
+      className="border-b border-sage-100 px-4 py-3 text-left text-xs font-bold uppercase tracking-wider text-sage-700"
+    >
       {children}
     </th>
   );

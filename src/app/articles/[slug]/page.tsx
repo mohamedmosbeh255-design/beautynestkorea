@@ -9,6 +9,7 @@ import { getArticleBySlug, getPublishedArticles, getRelatedProducts } from "@/li
 import { siteBaseUrl } from "@/lib/market-report";
 import { breadcrumbJsonLd } from "@/lib/schema";
 import { isAffiliateDomainLink } from "@/lib/affiliates";
+import { ARTICLE_ALLOWED_ELEMENTS, sanitizeArticleUrl } from "@/lib/article-markdown";
 import ArticleNotice from "@/components/ArticleNotice";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import ShareButtons from "@/components/ShareButtons";
@@ -66,7 +67,8 @@ function formatDate(iso?: string | null): string | null {
 // external links open in a new tab; affiliate domains carry
 // rel="nofollow sponsored noopener" per site policy (outbound only).
 function BodyLink({ href, children }: { href?: string; children?: ReactNode }) {
-  const url = href ?? "";
+  const url = sanitizeArticleUrl(href ?? "");
+  if (!url) return <>{children}</>;
   const cls =
     "font-medium text-sage-700 underline decoration-sage-300 underline-offset-2 transition hover:text-sage-600 hover:decoration-sage-500";
   if (url.startsWith("/") || url.startsWith("#")) {
@@ -164,6 +166,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <div id="article-body" className="prose-beauty mt-6 space-y-5 text-[1rem] leading-relaxed text-ink/90 sm:text-[1.05rem]">
         <ReactMarkdown
           remarkPlugins={[remarkGfm]}
+          skipHtml
+          allowedElements={ARTICLE_ALLOWED_ELEMENTS}
+          urlTransform={sanitizeArticleUrl}
           components={{
             a: BodyLink,
             table: ArticleTable,
@@ -181,7 +186,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               </h3>
             ),
             p: ({ children }) => <p className="text-ink-soft">{children}</p>,
-            li: ({ children }) => <li className="text-ink-soft">{children}</li>,
+            ul: ({ children }) => (
+              <ul className="list-disc space-y-1 pl-6 marker:text-sage-500">{children}</ul>
+            ),
+            ol: ({ children }) => (
+              <ol className="list-decimal space-y-1 pl-6 marker:font-semibold marker:text-sage-600">
+                {children}
+              </ol>
+            ),
+            li: ({ children }) => <li className="pl-1 text-ink-soft">{children}</li>,
+            strong: ({ children }) => <strong className="font-semibold text-ink">{children}</strong>,
+            em: ({ children }) => <em className="italic">{children}</em>,
             blockquote: ({ children }) => (
               <blockquote className="rounded-r-2xl border-l-4 border-sage-300 bg-sage-50 px-4 py-4 text-[0.9rem] leading-relaxed text-sage-900 sm:px-5 sm:text-[0.95rem] [&>p]:my-2">
                 {children}
