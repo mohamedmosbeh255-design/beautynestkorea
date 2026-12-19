@@ -1,12 +1,23 @@
 "use client";
 
-import { useForm } from "react-hook-form";
+import { useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { articleSchema, type ArticleFormInput, type ArticleFormValues } from "@/lib/validations";
 import { ARTICLE_CATEGORIES, type Article } from "@/lib/types";
 import { slugify } from "@/lib/utils";
-import { useState } from "react";
+import { useRef, useState, type ChangeEvent } from "react";
 import { Loader2 } from "lucide-react";
+import {
+  ARTICLE_FILE_ACCEPT,
+  MAX_ARTICLE_FILE_BYTES,
+  readArticleFile,
+} from "@/lib/article-import";
+import ArticleMarkdownPreview, {
+  EMPTY_ARTICLE_MARKDOWN_COUNTS,
+  getArticleMarkdownWarnings,
+  isArticleContentConfirmedForSave,
+  type ArticleMarkdownCounts,
+} from "@/components/admin/ArticleMarkdownPreview";
 
 export interface ProductOption {
   id: string;
@@ -29,6 +40,7 @@ export default function ArticleForm({
     register,
     handleSubmit,
     setValue,
+    control,
     formState: { errors: formErrors },
   } = useForm<ArticleFormInput, unknown, ArticleFormValues>({
     resolver: zodResolver(articleSchema),
@@ -45,8 +57,16 @@ export default function ArticleForm({
   });
 
   const errors = formErrors;
+  const contentValue = useWatch({ control, name: "content" }) ?? "";
   const [submitting, setSubmitting] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
+  const [importing, setImporting] = useState(false);
+  const [importError, setImportError] = useState<string | null>(null);
+  const [importNotice, setImportNotice] = useState<string | null>(null);
+  const [previewCounts, setPreviewCounts] = useState<ArticleMarkdownCounts>(EMPTY_ARTICLE_MARKDOWN_COUNTS);
+  const [confirmedContent, setConfirmedContent] = useState<string | null>(null);
+  const previewRef = useRef<HTMLDivElement>(null);
+  const warnings = getArticleMarkdownWarnings(previewCounts);
   const [selected, setSelected] = useState<string[]>(initial?.related_product_ids ?? []);
   // Related-products guard: never let a nullish prop reach `.length`/`.map` below.
   const options = Array.isArray(productOptions) ? productOptions : [];
@@ -61,7 +81,52 @@ export default function ArticleForm({
     });
   };
 
+  const handleImportFile = async (event: ChangeEvent<HTMLInputElement>) => {
+    const input = event.currentTarget;
+    const file = input.files?.[0];
+    if (!file) return;
+
+    setImportError(null);
+    setImportNotice(null);
+    setImporting(true);
+    try {
+      const result = await readArticleFile(file);
+      if (
+        contentValue.length > 0 &&
+        !window.confirm(
+          `Replace the current article content with the exact contents of “${file.name}”? The form is not saved until you click save.`
+        )
+      ) {
+        return;
+      }
+      setValue("content", result.text, { shouldDirty: true, shouldValidate: true });
+      setConfirmedContent(null);
+      const bomNote = result.removedBom
+        ? " A leading UTF-8 BOM encoding mark was removed; every content character was preserved."
+        : " Line endings, whitespace, and Markdown were preserved exactly.";
+      setImportNotice(
+        `Imported ${result.fileName} (${result.bytes.toLocaleString()} bytes) into the content field.${bomNote} Nothing is saved until you click save.`
+      );
+    } catch (e: unknown) {
+      setImportError(e instanceof Error && e.message ? e.message : "Could not import this file.");
+    } finally {
+      setImporting(false);
+      input.value = "";
+    }
+  };
+
+  const handleSuspiciousConfirmation = (event: ChangeEvent<HTMLInputElement>) => {
+    setConfirmedContent(event.target.checked ? contentValue : null);
+  };
+
   const onSubmit = async (values: ArticleFormValues) => {
+    const content = values.content ?? "";
+    if (!isArticleContentConfirmedForSave(previewCounts, content, confirmedContent)) {
+      setFormError(
+        "Review the suspicious-content warning in the live preview and confirm the content before saving."
+      );
+      return;
+    }
     if (selected.length > MAX_RELATED) {
       setFormError(`Pick at most ${MAX_RELATED} related products (currently ${selected.length}).`);
       return;
@@ -140,9 +205,81 @@ export default function ArticleForm({
         </div>
         <div className="md:col-span-2">
           <label className={label}>Content * (markdown supported, min 50 chars)</label>
+          <div className="mb-3 rounded-2xl border border-dashed border-sage-200 bg-sage-50/40 p-3.5">
+            <div className="flex flex-wrap items-center gap-3">
+              <input
+                type="file"
+                accept={ARTICLE_FILE_ACCEPT}
+                onChange={handleImportFile}
+                disabled={submitting || importing}
+                aria-label="Import Markdown file"
+                className="block max-w-full cursor-pointer text-xs text-ink-soft file:mr-3 file:cursor-pointer file:rounded-xl file:border-0 file:bg-ink file:px-3.5 file:py-2 file:text-xs file:font-semibold file:text-white hover:file:bg-sage-700 disabled:cursor-not-allowed disabled:opacity-60"
+              />
+              {importing && (
+                <span className="inline-flex items-center gap-1.5 text-xs text-ink-soft">
+                  <Loader2 className="h-3.5 w-3.5 animate-spin" /> Reading file…
+                </span>
+              )}
+            </div>
+            <p className="mt-2 text-[11px] text-ink-soft">
+              Import a local UTF-8 .md, .markdown, or .txt file (max {MAX_ARTICLE_FILE_BYTES / 1024} KiB). Its text goes into the content field exactly — no trimming, newline changes, or Markdown rewriting. You can still edit the textarea.
+            </p>
+            {importNotice && (
+              <p role="status" className="mt-2 rounded-xl bg-emerald-50 px-3 py-2 text-xs text-emerald-800">
+                {importNotice}
+              </p>
+            )}
+            {importError && (
+              <p role="alert" className="mt-2 rounded-xl bg-red-50 px-3 py-2 text-xs text-red-700">
+                {importError}
+              </p>
+            )}
+          </div>
           <textarea {...register("content")} rows={14} className={input} placeholder={"## Why this routine works\n\nStart with a gentle cleanser…"} />
           {errors.content && <p className="mt-1 text-xs text-red-600">{errors.content.message}</p>}
           <p className="mt-1 text-[11px] text-ink-soft">Headings, lists, bold and links render automatically. No affiliate disclosure needed in the body — the site-wide notice covers monetised links.</p>
+        </div>
+        <div className="md:col-span-2">
+          <div className="rounded-2xl border border-sage-100 bg-white/60 p-4 sm:p-5">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="font-serif-display text-base font-bold text-ink">Live article preview</h2>
+              <span className="text-[11px] text-ink-soft">Shared with the public article renderer and sanitizer</span>
+            </div>
+            <div className="mt-3 flex flex-wrap gap-2 text-[11px] font-semibold text-ink-soft">
+              <span className="rounded-full bg-sage-50 px-2.5 py-1">H2 {previewCounts.h2}</span>
+              <span className="rounded-full bg-sage-50 px-2.5 py-1">H3 {previewCounts.h3}</span>
+              <span className="rounded-full bg-sage-50 px-2.5 py-1">Tables {previewCounts.tables}</span>
+              <span className="rounded-full bg-sage-50 px-2.5 py-1">Lists {previewCounts.lists}</span>
+              <span className="rounded-full bg-sage-50 px-2.5 py-1">Links {previewCounts.links}</span>
+            </div>
+            {warnings.length > 0 && (
+              <div role="alert" className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-3 text-xs text-amber-900">
+                <p className="font-bold">Review before saving</p>
+                <ul className="mt-1 list-disc space-y-1 pl-4">
+                  {warnings.map((warning) => (
+                    <li key={warning}>{warning}</li>
+                  ))}
+                </ul>
+                <label className="mt-2.5 flex items-start gap-2 font-medium">
+                  <input
+                    type="checkbox"
+                    checked={confirmedContent === contentValue}
+                    onChange={handleSuspiciousConfirmation}
+                    className="mt-0.5 h-4 w-4 accent-amber-600"
+                  />
+                  <span>I reviewed the preview and confirm this content is intentional as written.</span>
+                </label>
+              </div>
+            )}
+            <div className="mt-4">
+              <ArticleMarkdownPreview
+                content={contentValue}
+                previewRef={previewRef}
+                onCountsChange={setPreviewCounts}
+              />
+            </div>
+            <p className="mt-2 text-[11px] text-ink-soft">Preview shows the article body only; site notices, Recommended Products, and sharing controls are added on the public page. Links are disabled in the preview.</p>
+          </div>
         </div>
         <div className="md:col-span-2">
           <label className={label}>Related products ({selected.length}/{MAX_RELATED}) — drives the “Recommended Products” section</label>
@@ -189,7 +326,7 @@ export default function ArticleForm({
       </div>
       <button
         type="submit"
-        disabled={submitting}
+        disabled={submitting || importing}
         className="mt-6 inline-flex items-center gap-2 rounded-2xl bg-ink px-8 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-sage-700 disabled:opacity-60"
       >
         {submitting && <Loader2 className="h-4 w-4 animate-spin" />}

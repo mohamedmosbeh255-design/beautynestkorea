@@ -1,17 +1,42 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import ts from "typescript";
-import * as jsxRuntime from "react/jsx-runtime";
 import {
   ARTICLE_ALLOWED_ELEMENTS,
   sanitizeArticleUrl,
 } from "../src/lib/article-markdown.ts";
+import { loadTsx } from "./helpers/load-tsx.mjs";
+
+const PUBLIC_RENDERER_BEFORE_SHA256 = "fe16824361db18b9d9cf3621784ddcf17f04638e0450540390d6e69a2983cc1b";
+const PUBLIC_MARKDOWN_FIXTURE = `## Main section
+
+Paragraph with **bold** and *italic* and [internal](/articles/test) and [Amazon](https://www.amazon.com/dp/B0FX418XT8?tag=beautynest202-20) and [DOI](https://doi.org/10.1111/jocd.15748).
+
+### Subsection
+
+- First
+- Second
+
+1. One
+2. Two
+
+| Feature | Details |
+| --- | --- |
+| Brand | Arencia |
+| Link | [Example](https://example.com/a?b=1) |
+
+> Quoted **text**.
+
+<script>alert("x")</script>
+<img src=x onerror="alert(1)">
+[bad](javascript:alert(1))
+`;
 
 function render(markdown) {
   return renderToStaticMarkup(
@@ -28,26 +53,9 @@ function render(markdown) {
   );
 }
 
-/** Load a minimal TSX component in-process for assertions without a JSX runtime in Node. */
-function loadTsx(relativePath) {
-  const file = fileURLToPath(new URL(relativePath, import.meta.url));
-  const source = readFileSync(file, "utf8");
-  const output = ts.transpileModule(source, {
-    compilerOptions: {
-      module: ts.ModuleKind.CommonJS,
-      target: ts.ScriptTarget.ES2022,
-      jsx: ts.JsxEmit.ReactJSX,
-      esModuleInterop: true,
-    },
-  }).outputText;
-  const mod = { exports: {} };
-  const require = (id) => {
-    if (id === "react/jsx-runtime") return jsxRuntime;
-    if (id === "react") return React;
-    throw new Error(`Unexpected import in test loader: ${id}`);
-  };
-  new Function("require", "module", "exports", output)(require, mod, mod.exports);
-  return mod.exports;
+function renderShared(markdown) {
+  const { default: ArticleMarkdown } = loadTsx("src/components/ArticleMarkdown.tsx");
+  return renderToStaticMarkup(React.createElement(ArticleMarkdown, null, markdown));
 }
 
 test("renders H2 and H3 headings as real heading elements", () => {
@@ -80,7 +88,7 @@ test("renders GFM tables with header and body cells", () => {
 });
 
 test("table header cells expose scope=col for accessibility", () => {
-  const { ArticleTableHeader } = loadTsx("../src/components/ArticleTable.tsx");
+  const { ArticleTableHeader } = loadTsx("src/components/ArticleTable.tsx");
   const html = renderToStaticMarkup(React.createElement(ArticleTableHeader, null, "Feature"));
   assert.match(html, /<th scope="col"/);
   assert.match(html, />Feature<\/th>/);
@@ -152,4 +160,50 @@ test("allows safe protocols, relative paths, fragments, and mailto", () => {
     assert.equal(sanitizeArticleUrl(input), expected);
   }
   assert.equal(sanitizeArticleUrl(""), "");
+});
+
+test("shared ArticleMarkdown renders headings, lists, tables, formatting, and exact safe links", () => {
+  const html = renderShared(PUBLIC_MARKDOWN_FIXTURE);
+
+  assert.match(html, /<h2 class="font-serif-display scroll-mt-24 pt-4 text-xl font-bold tracking-tight text-ink sm:text-2xl">Main section<\/h2>/);
+  assert.match(html, /<h3 class="font-serif-display scroll-mt-24 pt-2 text-lg font-bold tracking-tight text-ink sm:text-xl">Subsection<\/h3>/);
+  assert.match(html, /<ul class="list-disc space-y-1 pl-6 marker:text-sage-500">/);
+  assert.match(html, /<ol class="list-decimal space-y-1 pl-6 marker:font-semibold marker:text-sage-600">/);
+  assert.match(html, /<table class="article-table /);
+  assert.match(html, /<th scope="col"/);
+  assert.match(html, /<strong class="font-semibold text-ink">bold<\/strong>/);
+  assert.match(html, /<em class="italic">italic<\/em>/);
+  assert.match(html, /<blockquote class=/);
+
+  assert.ok(html.includes('href="/articles/test"'));
+  assert.ok(html.includes('href="https://www.amazon.com/dp/B0FX418XT8?tag=beautynest202-20" target="_blank" rel="nofollow sponsored noopener"'));
+  assert.ok(html.includes('href="https://doi.org/10.1111/jocd.15748" target="_blank" rel="noopener"'));
+  assert.ok(html.includes('href="https://example.com/a?b=1" target="_blank" rel="noopener"'));
+});
+
+test("shared ArticleMarkdown strips raw HTML and unsafe link schemes", () => {
+  const html = renderShared(PUBLIC_MARKDOWN_FIXTURE);
+
+  assert.doesNotMatch(html, /<script|<iframe|<img|onerror|javascript:/i);
+  assert.doesNotMatch(html, />bad<\/a>/);
+});
+
+test("shared ArticleMarkdown output is byte-identical to the pre-extraction public renderer", () => {
+  const html = renderShared(PUBLIC_MARKDOWN_FIXTURE);
+  const hash = createHash("sha256").update(html).digest("hex");
+  assert.equal(hash, PUBLIC_RENDERER_BEFORE_SHA256);
+});
+
+test("public article page uses shared ArticleMarkdown with unchanged body wrapper", () => {
+  const pagePath = fileURLToPath(new URL("../src/app/articles/[slug]/page.tsx", import.meta.url));
+  const pageSource = readFileSync(pagePath, "utf8");
+
+  assert.match(pageSource, /import ArticleMarkdown from "@\/components\/ArticleMarkdown";/);
+  assert.ok(
+    pageSource.includes(
+      '<div id="article-body" className="prose-beauty mt-6 space-y-5 text-[1rem] leading-relaxed text-ink/90 sm:text-[1.05rem]">'
+    )
+  );
+  assert.ok(pageSource.includes("<ArticleMarkdown>{article.content}</ArticleMarkdown>"));
+  assert.doesNotMatch(pageSource, /from "react-markdown"|function BodyLink|ArticleTableHeader/);
 });
