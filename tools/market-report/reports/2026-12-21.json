@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T13:46:34.560Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [],
+  "trendTerms": [],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [],
+  "newsIngredients": [],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "failed",
+      "detail": "no article answered (18 request(s) attempted)"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 0 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "failed",
+      "detail": "no skincare-matching headline in either query"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 3/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Wikimedia pageviews (ingredient interest), Reddit community (SkincareAddiction + KoreanBeauty), Google News RSS (EN + KO)",
+    "**Ingredient interest:** no pageview data today — every tracked article request failed (see section 1). Secondary Google Trends signal: 12/12 markets answered (120 items scanned), 0 skincare matches.",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** no skincare-matching headline in today's news feeds — the per-query log in section 3 shows what each feed returned.",
+    "**Biggest mover vs 2026-12-20:** no ingredient moved in either direction; the conversation mix is flat.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **sunscreen**, the strongest demand signal available today (source: default editorial pick; social source: static-fallback)."
+  ]
+}
