@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T12:05:21.142Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Panthenol (B5)",
+      "views": 78,
+      "previous": 63,
+      "delta": 15
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "views": 804,
+      "previous": 796,
+      "delta": 8
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 64,
+      "previous": 56,
+      "delta": 8
+    },
+    {
+      "name": "Ceramides",
+      "views": 77,
+      "previous": 70,
+      "delta": 7
+    },
+    {
+      "name": "Niacinamide",
+      "views": 12,
+      "previous": 9,
+      "delta": 3
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "views": 287,
+      "previous": 287,
+      "delta": 0
+    },
+    {
+      "name": "Squalane",
+      "views": 58,
+      "previous": 61,
+      "delta": -3
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 26,
+      "previous": 31,
+      "delta": -5
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 43,
+      "previous": 50,
+      "delta": -7
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 307,
+      "previous": 321,
+      "delta": -14
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 214,
+      "previous": 230,
+      "delta": -16
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 436,
+      "previous": 460,
+      "delta": -24
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 99,
+      "previous": 137,
+      "delta": -38
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 117,
+      "previous": 166,
+      "delta": -49
+    },
+    {
+      "name": "Vitamin C",
+      "views": 420,
+      "previous": 475,
+      "delta": -55
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 331,
+      "previous": 414,
+      "delta": -83
+    }
+  ],
+  "trendTerms": [],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "The 5 Best Retinol Serums (2026): Expert Approved",
+    "A 70-year-old Shopper Says Their Crepey ‘Turkey Neck’ Is ‘90% Gone’ Thanks to This $20 Retinol Cream",
+    "A 70-Year-Old’s “Turkey Neck” Is So Firm Their Saggy Chin Skin Is “90% Gone” Thanks to This $20 Retinol Cream",
+    "The Exact Retinal Kylie Jenner Uses Is Just $15 Right Now — Plus, More Amazon Anti-Aging Skincare Deals",
+    "뷰티 숏폼 260만 건 보니…11월 콜라겐·PDRN 제친 화장품 성분은? [룩앤씬]",
+    "Korean Skincare Brand fromnature Opens Official U.S. TikTok Shop, Expands Amazon Sales With Vegan Banana PDRN Line",
+    "\"I tried this 5 star bestselling retinol – here's why it's the best for softening fine lines & plumping skin\"",
+    "The Beginner’s Guide to Retinol for Men, According to the Experts",
+    "A Dermatologist Spilled All the Retinol Products You Should Be Using—From Your 30s to 70s",
+    "My Grandma, 68, Wants to Firm Up Her Turkey Neck—I Told Her About the Retinol Serum Fans Say Leaves Skin “Tight”",
+    "We tested more than a dozen viral Medicube products — these are the ones actually worth it",
+    "성분 따지는 소비자 잡아라…NAD+·PDRN 스킨케어 약국 입점 잇따라"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 38
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 23
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 6
+    },
+    {
+      "name": "Bakuchiol",
+      "count": 1
+    },
+    {
+      "name": "Collagen",
+      "count": 1
+    },
+    {
+      "name": "Exosomes",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    },
+    {
+      "name": "Peptides",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-25 vs 2026-12-24"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 0 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 70 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-25 vs 2026-12-24). Biggest rise: **Panthenol (B5)** +15 views (+23.8%). Highest volume: **Panthenol (B5)** (78 views). Secondary Google Trends signal: none today (12/12 markets answered, 120 items scanned, 0 skincare matches).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 70 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (38 headline(s)), brand **Medicube** (4 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-25 vs 2026-12-24):** up — Panthenol (B5) +15 views; down — Tranexamic Acid -83 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
