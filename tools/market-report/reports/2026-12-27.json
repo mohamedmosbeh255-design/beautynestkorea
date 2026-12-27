@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T12:19:16.092Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Retinol / Retinoids",
+      "views": 933,
+      "previous": 804,
+      "delta": 129
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 375,
+      "previous": 307,
+      "delta": 68
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 145,
+      "previous": 117,
+      "delta": 28
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 127,
+      "previous": 99,
+      "delta": 28
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 48,
+      "previous": 26,
+      "delta": 22
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 455,
+      "previous": 436,
+      "delta": 19
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 346,
+      "previous": 331,
+      "delta": 15
+    },
+    {
+      "name": "Squalane",
+      "views": 69,
+      "previous": 58,
+      "delta": 11
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 74,
+      "previous": 64,
+      "delta": 10
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 220,
+      "previous": 214,
+      "delta": 6
+    },
+    {
+      "name": "Vitamin C",
+      "views": 425,
+      "previous": 420,
+      "delta": 5
+    },
+    {
+      "name": "Niacinamide",
+      "views": 10,
+      "previous": 12,
+      "delta": -2
+    },
+    {
+      "name": "Ceramides",
+      "views": 72,
+      "previous": 77,
+      "delta": -5
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 38,
+      "previous": 43,
+      "delta": -5
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 71,
+      "previous": 78,
+      "delta": -7
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "views": 278,
+      "previous": 287,
+      "delta": -9
+    }
+  ],
+  "trendTerms": [
+    "csa police ai data breaches"
+  ],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "Anti-aging 2027: The trend of pure plant-based retinol 5.0 takes center stage.",
+    "PDRN Is Everywhere, But What Can It Do for Men’s Skin?",
+    "The 5 Best Retinol Serums (2026): Expert Approved",
+    "A 70-year-old Shopper Says Their Crepey ‘Turkey Neck’ Is ‘90% Gone’ Thanks to This $20 Retinol Cream",
+    "A 70-Year-Old’s “Turkey Neck” Is So Firm Their Saggy Chin Skin Is “90% Gone” Thanks to This $20 Retinol Cream",
+    "뷰티 숏폼 260만 건 보니…11월 콜라겐·PDRN 제친 화장품 성분은? [룩앤씬]",
+    "Korean Skincare Brand fromnature Opens Official U.S. TikTok Shop, Expands Amazon Sales With Vegan Banana PDRN Line",
+    "\"I tried this 5 star bestselling retinol – here's why it's the best for softening fine lines & plumping skin\"",
+    "The Beginner’s Guide to Retinol for Men, According to the Experts",
+    "A Dermatologist Spilled All the Retinol Products You Should Be Using—From Your 30s to 70s",
+    "My Grandma, 68, Wants to Firm Up Her Turkey Neck—I Told Her About the Retinol Serum Fans Say Leaves Skin “Tight”",
+    "We tested more than a dozen viral Medicube products — these are the ones actually worth it"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 38
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 20
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 6
+    },
+    {
+      "name": "Bakuchiol",
+      "count": 1
+    },
+    {
+      "name": "Collagen",
+      "count": 1
+    },
+    {
+      "name": "Exosomes",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    },
+    {
+      "name": "Peptides",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-26 vs 2026-12-25"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 1 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 68 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-26 vs 2026-12-25). Biggest rise: **Retinol / Retinoids** +129 views (+16.0%). Highest volume: **Retinol / Retinoids** (933 views). Secondary Google Trends signal: \"csa police ai data breaches\" in 1 market(s).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 68 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (38 headline(s)), brand **Medicube** (4 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-26 vs 2026-12-25):** up — Retinol / Retinoids +129 views; down — Hyaluronic Acid -9 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
