@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T15:02:18.149Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Hyaluronic Acid",
+      "views": 406,
+      "previous": 278,
+      "delta": 128
+    },
+    {
+      "name": "Vitamin C",
+      "views": 474,
+      "previous": 425,
+      "delta": 49
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 194,
+      "previous": 145,
+      "delta": 49
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 411,
+      "previous": 375,
+      "delta": 36
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 150,
+      "previous": 127,
+      "delta": 23
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 365,
+      "previous": 346,
+      "delta": 19
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 238,
+      "previous": 220,
+      "delta": 18
+    },
+    {
+      "name": "Ceramides",
+      "views": 88,
+      "previous": 72,
+      "delta": 16
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 54,
+      "previous": 38,
+      "delta": 16
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 468,
+      "previous": 455,
+      "delta": 13
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 81,
+      "previous": 71,
+      "delta": 10
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "views": 941,
+      "previous": 933,
+      "delta": 8
+    },
+    {
+      "name": "Niacinamide",
+      "views": 7,
+      "previous": 10,
+      "delta": -3
+    },
+    {
+      "name": "Squalane",
+      "views": 62,
+      "previous": 69,
+      "delta": -7
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 58,
+      "previous": 74,
+      "delta": -16
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 32,
+      "previous": 48,
+      "delta": -16
+    }
+  ],
+  "trendTerms": [
+    "singapore data breaches cybersecurity workload"
+  ],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "“I'm a skin expert – here's the one thing to add to your routine in 2027 (that isn't SPF)”",
+    "Why Squalane Deserves A Spot In Your Winter Skincare Routine",
+    "Dr. Idriss Skincare Is Entering the Retinol Game at Sephora",
+    "Cellular signalling, regenerative routines, and next-gen peptides: the skincare trends set to dominate in 2027",
+    "PDRN Is Everywhere, But What Can It Do for Men’s Skin?",
+    "The 5 Best Retinol Serums (2026): Expert Approved",
+    "A 70-year-old Shopper Says Their Crepey ‘Turkey Neck’ Is ‘90% Gone’ Thanks to This $20 Retinol Cream",
+    "A 70-Year-Old’s “Turkey Neck” Is So Firm Their Saggy Chin Skin Is “90% Gone” Thanks to This $20 Retinol Cream",
+    "해외에서도 난리 난 K뷰티 PDRN, 뭐부터 써볼까?",
+    "Korean Skincare Brand fromnature Opens Official U.S. TikTok Shop, Expands Amazon Sales With Vegan Banana PDRN Line",
+    "\"I tried this 5 star bestselling retinol – here's why it's the best for softening fine lines & plumping skin\"",
+    "The Beginner’s Guide to Retinol for Men, According to the Experts"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 40
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 22
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 6
+    },
+    {
+      "name": "Peptides",
+      "count": 2
+    },
+    {
+      "name": "Collagen",
+      "count": 1
+    },
+    {
+      "name": "Exosomes",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    },
+    {
+      "name": "Squalane",
+      "count": 1
+    },
+    {
+      "name": "Sunscreen (unspecified)",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2026-12-27 vs 2026-12-26"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 1 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 74 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2026-12-27 vs 2026-12-26). Biggest rise: **Hyaluronic Acid** +128 views (+46.0%). Highest volume: **Hyaluronic Acid** (406 views). Secondary Google Trends signal: \"singapore data breaches cybersecurity workload\" in 1 market(s).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 74 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (40 headline(s)), brand **Medicube** (4 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2026-12-27 vs 2026-12-26):** up — Hyaluronic Acid +128 views; down — Bakuchiol -16 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
