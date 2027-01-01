@@ -4,7 +4,6 @@ import { Playfair_Display, Inter } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
-import AnnouncementBar from "@/components/AnnouncementBar";
 import Footer from "@/components/Footer";
 import { siteBaseUrl } from "@/lib/market-report";
 import { organizationJsonLd } from "@/lib/schema";
@@ -67,7 +66,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd(siteUrl)) }}
         />
-        <AnnouncementBar />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
