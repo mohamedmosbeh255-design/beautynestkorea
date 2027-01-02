@@ -1,0 +1,229 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T12:47:01.925Z",
+  "tool": "market-report v1.1.0",
+  "wikiViews": [
+    {
+      "name": "Salicylic Acid (BHA)",
+      "views": 507,
+      "previous": 456,
+      "delta": 51
+    },
+    {
+      "name": "Benzoyl Peroxide",
+      "views": 138,
+      "previous": 97,
+      "delta": 41
+    },
+    {
+      "name": "Niacinamide",
+      "views": 27,
+      "previous": 8,
+      "delta": 19
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "views": 249,
+      "previous": 234,
+      "delta": 15
+    },
+    {
+      "name": "Ceramides",
+      "views": 91,
+      "previous": 77,
+      "delta": 14
+    },
+    {
+      "name": "Kojic Acid",
+      "views": 45,
+      "previous": 42,
+      "delta": 3
+    },
+    {
+      "name": "Azelaic Acid",
+      "views": 319,
+      "previous": 326,
+      "delta": -7
+    },
+    {
+      "name": "Panthenol (B5)",
+      "views": 60,
+      "previous": 70,
+      "delta": -10
+    },
+    {
+      "name": "Bakuchiol",
+      "views": 45,
+      "previous": 55,
+      "delta": -10
+    },
+    {
+      "name": "Snail Mucin",
+      "views": 28,
+      "previous": 43,
+      "delta": -15
+    },
+    {
+      "name": "Squalane",
+      "views": 67,
+      "previous": 93,
+      "delta": -26
+    },
+    {
+      "name": "Glycolic / AHA",
+      "views": 113,
+      "previous": 146,
+      "delta": -33
+    },
+    {
+      "name": "Centella Asiatica (Cica)",
+      "views": 170,
+      "previous": 206,
+      "delta": -36
+    },
+    {
+      "name": "Tranexamic Acid",
+      "views": 399,
+      "previous": 452,
+      "delta": -53
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "views": 951,
+      "previous": 1062,
+      "delta": -111
+    },
+    {
+      "name": "Vitamin C",
+      "views": 409,
+      "previous": 522,
+      "delta": -113
+    }
+  ],
+  "trendTerms": [],
+  "ingredients": [],
+  "brands": [],
+  "communityPosts": [],
+  "newsHeadlines": [
+    "Unveil the benefits of using vitamin C in your winter skincare routine",
+    "PDRN, Tinted Sunscreens And LED Masks: Experts Decode 8 Biggest Skincare Trends Set To Take Over In 2027",
+    "The 5 Best Retinol Serums (2026): Expert Approved",
+    "PDRN 'salmon DNA' skincare: what it is and what's next",
+    "Salmon DNA for Your Scalp? Here’s What PDRN Can Actually Do for Hair",
+    "Shoppers Say This Hydrating Retinol Serum Made Their “Fine Lines Disappear” in Days, and It’s Only $10 a Bottle",
+    "Dr. Idriss Skincare Is Entering the Retinol Game at Sephora",
+    "Cellular signalling, regenerative routines, and next-gen peptides: the skincare trends set to dominate in 2027",
+    "PDRN Is Everywhere, But What Can It Do for Men’s Skin?",
+    "A 70-year-old Shopper Says Their Crepey ‘Turkey Neck’ Is ‘90% Gone’ Thanks to This $20 Retinol Cream",
+    "A 70-Year-Old’s “Turkey Neck” Is So Firm Their Saggy Chin Skin Is “90% Gone” Thanks to This $20 Retinol Cream",
+    "해외에서도 난리 난 K뷰티 PDRN, 뭐부터 써볼까?"
+  ],
+  "newsIngredients": [
+    {
+      "name": "PDRN / Salmon DNA",
+      "count": 41
+    },
+    {
+      "name": "Retinol / Retinoids",
+      "count": 22
+    },
+    {
+      "name": "Snail Mucin",
+      "count": 6
+    },
+    {
+      "name": "Bakuchiol",
+      "count": 2
+    },
+    {
+      "name": "Peptides",
+      "count": 2
+    },
+    {
+      "name": "Collagen",
+      "count": 1
+    },
+    {
+      "name": "Exosomes",
+      "count": 1
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "count": 1
+    },
+    {
+      "name": "Hypochlorous Acid",
+      "count": 1
+    },
+    {
+      "name": "Sunscreen (unspecified)",
+      "count": 1
+    },
+    {
+      "name": "Vitamin C",
+      "count": 1
+    }
+  ],
+  "hashtags": [
+    "#skincare",
+    "#skincaretips",
+    "#koreanskincare",
+    "#glassskin",
+    "#skincareroutine",
+    "#retinol",
+    "#niacinamide",
+    "#sunscreen",
+    "#slugging",
+    "#skincycling",
+    "#acne",
+    "#acnescar",
+    "#pores",
+    "#darkspots",
+    "#snailmucin",
+    "#pdrn",
+    "#collagen",
+    "#doublecleanse",
+    "#sensitiveskin",
+    "#beautyofjoseon"
+  ],
+  "sources": [
+    {
+      "id": "interest",
+      "state": "ok",
+      "detail": "16 ingredient(s) measured · 18/18 article requests OK · 2027-01-01 vs 2026-12-31"
+    },
+    {
+      "id": "trends",
+      "state": "ok",
+      "detail": "12/12 markets answered · 120 items · 0 skin matches"
+    },
+    {
+      "id": "community",
+      "state": "failed",
+      "detail": "no posts retrievable from JSON or Atom"
+    },
+    {
+      "id": "news",
+      "state": "ok",
+      "detail": "200 headline(s) read · 77 lexicon-matched · 12 shown"
+    },
+    {
+      "id": "social",
+      "state": "partial",
+      "detail": "curated static fallback (endpoint gated)"
+    },
+    {
+      "id": "watchlist",
+      "state": "ok",
+      "detail": "6 ASINs listed · 0 Amazon requests by design"
+    }
+  ],
+  "summary": [
+    "**Source health:** 5/6 sources produced data · degraded (documented fallback): TikTok Creative Center · failed: Reddit community (SkincareAddiction + KoreanBeauty)",
+    "**Ingredient interest:** 16/16 tracked ingredients measured (Wikipedia pageviews, 2027-01-01 vs 2026-12-31). Biggest rise: **Salicylic Acid (BHA)** +51 views (+11.2%). Highest volume: **Salicylic Acid (BHA)** (507 views). Secondary Google Trends signal: none today (12/12 markets answered, 120 items scanned, 0 skincare matches).",
+    "**Community pulse:** no community data today — both the public JSON and the Atom fallback returned nothing usable.",
+    "**News pulse:** 200 headline(s) read across 2 quer(ies), 77 matched the lexicon. Most-covered: **PDRN / Salmon DNA** (41 headline(s)), brand **Medicube** (4 headline(s)) — editorial coverage, not consumer demand.",
+    "**Biggest mover (pageviews 2027-01-01 vs 2026-12-31):** up — Salicylic Acid (BHA) +51 views; down — Vitamin C -113 views.",
+    "**Next action:** watchlist holds 6 ASINs with price/rating/BSR still not yet available; while those wait, prioritise content around **PDRN / Salmon DNA**, the strongest demand signal available today (source: news coverage; social source: static-fallback)."
+  ]
+}
